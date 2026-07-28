@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Política de Privacidade</title>
+</head>
+<body>
+    <h1>Política de Privacidade</h1>
+
+    <p>Este bot pode coletar informações necessárias para seu funcionamento, como:</p>
+
+    <ul>
+        <li>ID do usuário.</li>
+        <li>ID do servidor.</li>
+        <li>ID dos canais.</li>
+        <li>Informações de comandos utilizados.</li>
+    </ul>
+
+    <p>Esses dados são utilizados exclusivamente para o funcionamento do bot e não são vendidos ou compartilhados com terceiros.</p>
+
+    <p>Se desejar a remoção dos dados, entre em contato com o desenvolvedor.</p>
+
+    <p>Última atualização: Julho de 2026.</p>
+</body>
+</html>
